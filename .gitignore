@@ -1,0 +1,27 @@
+# Compiled output
+bin/
+*.class
+
+# Test output files
+lexer.txt
+parser.txt
+error.txt
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images
+*.png
+*.jpg
+*.jpeg
+
+# Documentation teaching materials (keep only CLAUDE.md)
+"词法分析教程.md"
+"词法分析设计建议.md"
+"语法分析教程.md"
